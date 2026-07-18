@@ -1,0 +1,29 @@
+export default function SectionHeading({
+  eyebrow,
+  title,
+  description,
+  light = false,
+}: {
+  eyebrow: string;
+  title: string;
+  description?: string;
+  light?: boolean;
+}) {
+  return (
+    <div className="max-w-2xl">
+      <p className="eyebrow">{eyebrow}</p>
+      <h2
+        className={`mt-3 font-display text-3xl leading-tight sm:text-4xl ${
+          light ? "text-paper" : "text-ink"
+        }`}
+      >
+        {title}
+      </h2>
+      {description && (
+        <p className={`mt-4 text-base leading-relaxed ${light ? "text-paper/75" : "text-ink-soft"}`}>
+          {description}
+        </p>
+      )}
+    </div>
+  );
+}
