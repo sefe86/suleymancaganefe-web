@@ -84,7 +84,7 @@ export const interests = [
   {
     title: "Yapısal Kalp Hastalıkları",
     description:
-      "Aort ve mitral kapak hastalıklarına yönelik perkütan tedavi yaklaşımları; TAVI endikasyon değerlendirmesi.",
+      "Aort , mitral , triküspid ve pulmoner kapak hastalıklarına yönelik perkütan tedavi yaklaşımları , atriyal septal defekt ve PFO kapatılması.",
   },
   {
     title: "İleri Evre Kalp Yetersizliği",
@@ -92,9 +92,9 @@ export const interests = [
       "İleri evre kalp yetersizliği hastalarının takibi; LVAD ve kalp nakli için hasta değerlendirme süreçleri.",
   },
   {
-    title: "İleri Ekokardiyografi",
+    title: "Ekokardiyografi",
     description:
-      "Miyokardiyal work, strain ve sağ ventrikül-pulmoner arter uyumu gibi ileri ekokardiyografik değerlendirmeler.",
+      "Transtorasik ve transözofageal ekokardiyografi değerlendirmeleri.",
   },
 ];
 
@@ -105,12 +105,12 @@ export const procedures = [
       "Koroner anjiyografi, kalp kateterizasyonu, intravasküler görüntüleme, kompleks koroner girişimler.",
   },
   {
-    title: "Yapısal Kalp Girişimleri",
+    title: "Yapısal Kalp Hastalıklarında Girişimsel Tedaviler",
     description:
-      "Aort kapak (TAVI) endikasyon değerlendirmesi ve mitral kapağa yönelik perkütan girişim yaklaşımları.",
+      "Aort , mitral , triküspid ve pulmoner kapak hastalıklarına yönelik perkütan tedavi yaklaşımları , atriyal septal defekt ve PFO kapatılması.",
   },
   {
-    title: "İleri Kalp Yetersizliği Değerlendirmesi",
+    title: "İleri EvreKalp Yetersizliği Değerlendirmesi",
     description:
       "LVAD ve kalp nakli adayı hastaların değerlendirilmesi, hemodinamik takip ve sağ kalp kateterizasyonu.",
   },
