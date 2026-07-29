@@ -75,26 +75,26 @@ export const memberships = [
   "DİKA",
 ];
 
-export const procedures = [
+export const interests = [
   {
-    title: "Koroner Anjiyografi & Perkütan Koroner Girişim",
+    title: "Kompleks Koroner Girişimler",
     description:
       "Koroner anjiyografi, kalp kateterizasyonu, intravasküler görüntüleme, kompleks koroner girişimler.",
   },
   {
-    title: "Yapısal Kalp Girişimleri",
+    title: "Yapısal Kalp Hastalıkları",
     description:
-      "Aort, mitral ve pulmoner kapağa yönelik perkütan girişimler , atriyal septal defekt ve patent foramen ovale kapatılması .",
+      "Aort ve mitral kapak hastalıklarına yönelik perkütan tedavi yaklaşımları; TAVI endikasyon değerlendirmesi.",
   },
   {
-    title: "İleri EvreKalp Yetersizliği Değerlendirmesi",
+    title: "İleri Evre Kalp Yetersizliği",
     description:
-      "LVAD (sol ventrikül mekanik destek cihazı)ve kalp nakli adayı hastaların değerlendirilmesi, hemodinamik takip ve sağ kalp kateterizasyonu.",
+      "İleri evre kalp yetersizliği hastalarının takibi; LVAD ve kalp nakli için hasta değerlendirme süreçleri.",
   },
   {
-    title: "Transtorasik & Transözofageal Ekokardiyografi",
+    title: "İleri Ekokardiyografi",
     description:
-      "Kapak hastalıkları, miyokardiyal fonksiyon ve hemodinamik değerlendirme için ileri düzey ekokardiyografi.",
+      "Miyokardiyal work, strain ve sağ ventrikül-pulmoner arter uyumu gibi ileri ekokardiyografik değerlendirmeler.",
   },
 ];
 
@@ -107,12 +107,12 @@ export const procedures = [
   {
     title: "Yapısal Kalp Girişimleri",
     description:
-      "Aort, mitral ve pulmoner kapağa yönelik perkütan girişimler , atriyal septal defekt ve patent foramen ovale kapatılması .",
+      "Aort kapak (TAVI) endikasyon değerlendirmesi ve mitral kapağa yönelik perkütan girişim yaklaşımları.",
   },
   {
-    title: "İleri EvreKalp Yetersizliği Değerlendirmesi",
+    title: "İleri Kalp Yetersizliği Değerlendirmesi",
     description:
-      "LVAD (sol ventrikül mekanik destek cihazı)ve kalp nakli adayı hastaların değerlendirilmesi, hemodinamik takip ve sağ kalp kateterizasyonu.",
+      "LVAD ve kalp nakli adayı hastaların değerlendirilmesi, hemodinamik takip ve sağ kalp kateterizasyonu.",
   },
   {
     title: "Transtorasik & Transözofageal Ekokardiyografi",
