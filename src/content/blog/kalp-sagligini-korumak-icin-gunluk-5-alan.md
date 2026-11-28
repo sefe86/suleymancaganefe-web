@@ -10,6 +10,7 @@ Kalp-damar hastalıkları dünya genelinde önde gelen ölüm nedenlerinden biri
 ## 1. Düzenli Fiziksel Aktivite
 
 Haftada en az 150 dakika orta yoğunlukta aerobik aktivite (tempolu yürüyüş, yüzme, bisiklet) kan basıncını, kolesterol profilini ve kalp-damar sağlığını olumlu etkiler. Aktiviteye başlamadan önce, özellikle bilinen bir kalp rahatsızlığı varsa, mutlaka bir hekime danışılmalıdır.
+[Sağlıklı spor](/images/blog/saglikli-spor.jpg)
 
 ## 2. Dengeli ve Tuzdan Fakir Beslenme
 
