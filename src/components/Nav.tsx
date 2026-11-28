@@ -10,6 +10,7 @@ const links = [
   { href: "/islemler", label: "Özellikli İşlemler" },
   { href: "/ilgi-alanlari", label: "İlgi Alanları" },
   { href: "/yayinlar", label: "Yayınlar" },
+  { href: "/blog", label: "Blog" },
   { href: "/iletisim", label: "İletişim" },
 ];
 
@@ -31,7 +32,7 @@ export default function Nav() {
 
         <nav className="hidden items-center gap-8 md:flex">
           {links.map((l) => {
-            const active = pathname === l.href;
+            const active = pathname === l.href || pathname.startsWith(`${l.href}/`);
             return (
               <Link
                 key={l.href}
