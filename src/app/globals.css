@@ -173,3 +173,18 @@ body {
   padding: 0.15em 0.4em;
   border-radius: 0.3em;
 }
+
+.blog-content img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 2em;
+  border-radius: 0.9rem;
+  border: 1px solid var(--line);
+}
+
+.blog-content p:has(> img) + p:has(> em:only-child) {
+  margin-top: 0.6em;
+  text-align: center;
+  font-size: 0.85em;
+}
