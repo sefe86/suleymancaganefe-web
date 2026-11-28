@@ -1,5 +1,5 @@
 ---
-title: "Kalp Sağlığını Korumak İçin Günlük Hayatta Dikkat Edilmesi Gereken 5 Alan"
+title: "Kalp Sağlığını Korumak İçin Günlük Hayatta Dikkat Edilmesi Gereken Alışkanlıklar"
 date: "2026-11-20"
 excerpt: "Kalp hastalıklarının büyük bölümü önlenebilir. Günlük rutininizde küçük değişikliklerle kalp sağlığınızı destekleyebileceğiniz beş temel alanı özetliyoruz."
 tags: ["Koruyucu Kardiyoloji", "Yaşam Tarzı"]
