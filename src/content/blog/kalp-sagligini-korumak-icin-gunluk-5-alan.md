@@ -14,6 +14,7 @@ Haftada en az 150 dakika orta yoğunlukta aerobik aktivite (tempolu yürüyüş,
 ## 2. Dengeli ve Tuzdan Fakir Beslenme
 
 Sebze, meyve, tam tahıl ve sağlıklı yağlar açısından zengin; işlenmiş gıda ve aşırı tuz tüketiminden uzak bir beslenme düzeni, hem kan basıncı hem de damar sağlığı üzerinde belirgin olumlu etki gösterir.
+![Sağlıklı beslenme](/images/blog/saglikli-beslenme.jpg)
 
 ## 3. Sigara ve Tütün Ürünlerinden Uzak Durmak
 
@@ -29,4 +30,4 @@ Kronik stres ve düzensiz uyku, kan basıncı ve kalp ritmi üzerinde olumsuz et
 
 ---
 
-*Bu yazı genel bilgilendirme amaçlıdır ve kişisel tıbbi tavsiye yerine geçmez. Kendi sağlık durumunuzla ilgili sorularınız için lütfen bir hekime danışınız.*
+_Bu yazı genel bilgilendirme amaçlıdır ve kişisel tıbbi tavsiye yerine geçmez. Kendi sağlık durumunuzla ilgili sorularınız için lütfen bir hekime danışınız._
