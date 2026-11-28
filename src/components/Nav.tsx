@@ -10,7 +10,7 @@ const links = [
   { href: "/islemler", label: "Özellikli İşlemler" },
   { href: "/ilgi-alanlari", label: "İlgi Alanları" },
   { href: "/yayinlar", label: "Yayınlar" },
-  { href: "/blog", label: "Blog" },
+  { href: "/blog", label: "Kalpten Yazılar" },
   { href: "/iletisim", label: "İletişim" },
 ];
 

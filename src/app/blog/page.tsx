@@ -5,7 +5,7 @@ import { profile } from "@/lib/content";
 import { getAllPosts, formatPostDate } from "@/lib/posts";
 
 export const metadata = {
-  title: `Blog | ${profile.name}`,
+  title: `Kalpten Yazılar | ${profile.name}`,
 };
 
 export default function BlogIndexPage() {
@@ -17,7 +17,7 @@ export default function BlogIndexPage() {
         <div className="mx-auto max-w-6xl px-6 py-16 sm:py-20">
           <SectionHeading
             eyebrow="Sağlık Yazıları"
-            title="Blog"
+            title="Kalpten Yazılar"
             description="Kalp sağlığı ve kardiyoloji üzerine bilgilendirici yazılar."
           />
           <Ecg className="mt-8 h-8 w-56" animate repeats={4} />

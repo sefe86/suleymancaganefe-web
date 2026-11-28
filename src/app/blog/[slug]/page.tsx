@@ -15,7 +15,7 @@ export async function generateMetadata({
 }) {
   const { slug } = await params;
   const post = getPostBySlug(slug);
-  if (!post) return { title: `Blog | ${profile.name}` };
+  if (!post) return { title: `Kalpten Yazılar | ${profile.name}` };
   return { title: `${post.title} | ${profile.name}` };
 }
 
